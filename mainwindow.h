@@ -2,6 +2,7 @@
 #define MAINWINDOW_H
 
 #include <QMainWindow>
+#include <QProcess>
 
 QT_BEGIN_NAMESPACE
 namespace Ui { class MainWindow; }
@@ -21,7 +22,8 @@ private slots:
 
 private:
     Ui::MainWindow *ui;
-
+    void startLogMonitor();
+    QProcess *logProcess = nullptr;
     void updateProxyStatus(); // проверка состояния прокси
 };
 

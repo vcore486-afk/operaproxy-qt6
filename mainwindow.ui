@@ -13,55 +13,100 @@
   <property name="windowTitle">
    <string>OperaProxy-qt6</string>
   </property>
-  <property name="windowIcon">
-   <iconset resource="resource.qrc">
-    <normaloff>:/opera.png</normaloff>:/opera.png</iconset>
-  </property>
   <widget class="QWidget" name="centralwidget">
-   <widget class="QPushButton" name="startProxy">
+   <widget class="QTabWidget" name="tabWidget">
     <property name="geometry">
      <rect>
-      <x>110</x>
-      <y>110</y>
-      <width>131</width>
-      <height>22</height>
+      <x>0</x>
+      <y>0</y>
+      <width>683</width>
+      <height>260</height>
      </rect>
     </property>
-    <property name="text">
-     <string>Запустить прокси</string>
+    <property name="currentIndex">
+     <number>1</number>
     </property>
-   </widget>
-   <widget class="QPushButton" name="stopProxy">
-    <property name="geometry">
-     <rect>
-      <x>440</x>
-      <y>110</y>
-      <width>131</width>
-      <height>22</height>
-     </rect>
-    </property>
-    <property name="text">
-     <string>Остановить прокси</string>
-    </property>
-   </widget>
-   <widget class="QLabel" name="labelStatus">
-    <property name="geometry">
-     <rect>
-      <x>280</x>
-      <y>50</y>
-      <width>131</width>
-      <height>22</height>
-     </rect>
-    </property>
-    <property name="styleSheet">
-     <string>color: red;</string>
-    </property>
-    <property name="text">
-     <string>Прокси не запущен</string>
-    </property>
-    <property name="alignment">
-     <set>Qt::AlignmentFlag::AlignCenter</set>
-    </property>
+    <widget class="QWidget" name="tabControl">
+     <attribute name="title">
+      <string>Управление</string>
+     </attribute>
+     <widget class="QPushButton" name="startProxy">
+      <property name="geometry">
+       <rect>
+        <x>110</x>
+        <y>110</y>
+        <width>131</width>
+        <height>22</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Запустить прокси</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="stopProxy">
+      <property name="geometry">
+       <rect>
+        <x>440</x>
+        <y>110</y>
+        <width>131</width>
+        <height>22</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Остановить прокси</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="labelStatus">
+      <property name="geometry">
+       <rect>
+        <x>280</x>
+        <y>50</y>
+        <width>131</width>
+        <height>22</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string>color: red;</string>
+      </property>
+      <property name="text">
+       <string>Прокси не запущен</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignmentFlag::AlignCenter</set>
+      </property>
+     </widget>
+    </widget>
+    <widget class="QWidget" name="tabMonitor">
+     <attribute name="title">
+      <string>Мониторинг</string>
+     </attribute>
+     <widget class="QLabel" name="monitorStatus">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>10</y>
+        <width>300</width>
+        <height>20</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>Статус: остановлен</string>
+      </property>
+     </widget>
+     <widget class="QTextEdit" name="proxyLog">
+      <property name="geometry">
+       <rect>
+        <x>10</x>
+        <y>40</y>
+        <width>650</width>
+        <height>170</height>
+       </rect>
+      </property>
+      <property name="readOnly">
+       <bool>true</bool>
+      </property>
+     </widget>
+    </widget>
    </widget>
   </widget>
   <widget class="QMenuBar" name="menubar">
@@ -76,8 +121,6 @@
   </widget>
   <widget class="QStatusBar" name="statusbar"/>
  </widget>
- <resources>
-  <include location="resource.qrc"/>
- </resources>
+ <resources/>
  <connections/>
 </ui>

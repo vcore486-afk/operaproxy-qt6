@@ -19,6 +19,9 @@ public:
 private slots:
     void on_startProxy_clicked();
     void on_stopProxy_clicked();
+    void on_startipfw_clicked();
+    void on_stopipfw_clicked();
+    void  checkServiceStatus();
 
 private:
     Ui::MainWindow *ui;

@@ -22,7 +22,9 @@
    <layout class="QVBoxLayout" name="mainLayout">
     <item>
      <widget class="QTabWidget" name="tabWidget">
-      <!-- Вкладка Управление -->
+      <property name="currentIndex">
+       <number>2</number>
+      </property>
       <widget class="QWidget" name="tabControlPage">
        <attribute name="title">
         <string>Управление</string>
@@ -30,14 +32,14 @@
        <layout class="QVBoxLayout" name="controlLayout">
         <item>
          <widget class="QLabel" name="labelStatus">
+          <property name="styleSheet">
+           <string>color: red;</string>
+          </property>
           <property name="text">
            <string>Прокси не запущен</string>
           </property>
           <property name="alignment">
            <set>Qt::AlignCenter</set>
-          </property>
-          <property name="styleSheet">
-           <string>color: red;</string>
           </property>
          </widget>
         </item>
@@ -61,7 +63,6 @@
         </item>
        </layout>
       </widget>
-      <!-- Вкладка Мониторинг -->
       <widget class="QWidget" name="tabMonitorPage">
        <attribute name="title">
         <string>Мониторинг</string>
@@ -83,6 +84,56 @@
         </item>
        </layout>
       </widget>
+      <widget class="QWidget" name="tab">
+       <attribute name="title">
+        <string>IPFW</string>
+       </attribute>
+       <widget class="QWidget" name="layoutWidget">
+        <property name="geometry">
+         <rect>
+          <x>0</x>
+          <y>180</y>
+          <width>661</width>
+          <height>131</height>
+         </rect>
+        </property>
+        <layout class="QHBoxLayout" name="buttonLayout_2">
+         <item>
+          <widget class="QPushButton" name="startipfw">
+           <property name="text">
+            <string>Запустить IPFW</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="stopipfw">
+           <property name="text">
+            <string>Остановить IPFW</string>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+       <widget class="QLabel" name="labelStatusipfw">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>20</y>
+          <width>643</width>
+          <height>144</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string>color: red;</string>
+        </property>
+        <property name="text">
+         <string>Прокси не запущен</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignCenter</set>
+        </property>
+       </widget>
+      </widget>
      </widget>
     </item>
    </layout>
@@ -93,7 +144,7 @@
      <x>0</x>
      <y>0</y>
      <width>683</width>
-     <height>19</height>
+     <height>20</height>
     </rect>
    </property>
   </widget>
